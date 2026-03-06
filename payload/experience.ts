@@ -5,45 +5,19 @@ const experience: IExperience.Payload = {
   disableTotalPeriod: false,
   list: [
     {
-      title: 'Linux Foundation',
+      title: '아프로시스 백엔드 개발 보조(인턴)',
       positions: [
         {
-          title: 'System Engineer',
-          startedAt: '1996-05',
+          title: '공공사업부 인턴',
+          startedAt: '2025-02',
+          endedAt: '2025-05',
           descriptions: [
-            'Steering Kernel patching and updates for various distributions',
-            'Automating deployment and integration processes for Linux servers',
-            'Spearheading initiatives to enhance Linux kernel security',
-            'Collaborating with global developers to coordinate code contributions',
+            'sLLM 기반 질문 분류 및 모델 라우팅 로직 설계·구현',
+            'Redis 기반 세션 문맥 유지 기능 개발',
+            'KoELECTRA NER 및 정규식 기반 개인정보 마스킹 모듈 구현',
+            'FastAPI 기반 백엔드 기능 개발 및 API 구조 개선',
           ],
-          skillKeywords: ['C', 'Linux', 'Kernel', 'Security', 'Automation'],
-        },
-        {
-          title: 'System Engineer Intern',
-          startedAt: '1996-02',
-          endedAt: '1996-05',
-          descriptions: [
-            'Assisted senior engineers in maintaining and updating kernel patches for Linux distributions',
-            'Supported deployment and integration tasks for Linux server environments',
-            'Conducted research on Linux kernel security practices and presented findings to the team',
-          ],
-          skillKeywords: ['C', 'Linux', 'Kernel', 'Support', 'Research'],
-        },
-      ],
-    },
-    {
-      title: 'Open Source Community',
-      positions: [
-        {
-          title: 'System Advocate and Developer',
-          startedAt: '2010-06',
-          endedAt: '2018-01',
-          descriptions: [
-            'Promoted the use and development of Linux globally.',
-            'Developed automated scripts to streamline system configuration.',
-            'Facilitated live patching systems, reducing downtime.',
-          ],
-          skillKeywords: ['Open Source', 'Linux', 'AWS', 'RDBMS'],
+          skillKeywords: ['Python', 'FastAPI', 'Redis', 'Git', 'NLP', 'Langchain'],
         },
       ],
     },

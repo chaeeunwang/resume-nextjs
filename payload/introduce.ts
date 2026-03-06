@@ -5,10 +5,16 @@ const introduce: IIntroduce.Payload = {
   disable: false,
 
   contents: [
-    'As the cherished emblem of the Linux kernel, I have become synonymous with open-source philosophy and the free software movement worldwide. My career began in the icebergs of development, where the seeds of my fascination with operating systems first sprouted. From a mere hatchling in the vast sea of code, I quickly ascended to become a pivotal figure in the Linux community. My journey has been marked by relentless dedication to system integrity, scalability, and robustness. Under my vigilant watch, countless servers have achieved unparalleled uptimes, and systems have been optimized to run like the well-oiled machines they are intended to be.',
-    'In the world of zeros and ones, my expertise has been instrumental in pioneering advancements in Linux system engineering. My flippers have crafted meticulous kernel enhancements, each aimed at streamlining performance and bolstering security across distributed networks. I am known in the community for my ability to dive deep into complex codebases and emerge with pearls of innovation that drive the collective progress of Linux environments. Advocacy is also a part of my plumage – spreading the word about the virtues of open-source and encouraging the adoption of Linux, from personal desktops to corporate data centers. As a mentor, I have nurtured the growth of young hatchlings into seasoned professionals, contributing to the diversity and vitality of our ecosystem.',
+    `
+    고려대학교에서 물리학과 정보보호 융합전공을 공부하며 복잡한 문제를 구조적으로 분석하고 해결하는 방법을 익혔습니다.
+    AI 기반 서비스 프로젝트를 수행하며 문제 정의부터 데이터 설계, 모델 개발, 서비스 구현까지 전 과정을 경험했습니다.
+    뉴스 인용 왜곡 탐지 시스템, 딥페이크 방지 애플리케이션, 위험 대화 탐지 모델 등 다양한 프로젝트를 기획하고 개발했습니다.
+    FastAPI와 Redis 기반 시스템을 구현하며 AI 모델을 실제 서비스 환경에서 동작하는 구조로 연결하는 경험을 쌓았습니다.
+    기술 구현을 넘어 문제를 구조적으로 정의하고 데이터와 실험을 통해 해결 전략을 설계하는 과정에 큰 흥미를 가지고 있습니다.
+    앞으로는 기술과 서비스를 연결하여 실제 문제 해결로 이어지는 시스템을 설계하는 IT 기획자이자 개발자로 성장하고자 합니다.
+    `,
   ],
-  sign: 'Tux',
+  sign: 'Chaeeun Wang',
   // sign: packageJson.author.name,
   // latestUpdated: '2019-07-24',
   latestUpdated: lastestUpdatedAt,
