@@ -1,4 +1,4 @@
-import { Badge, Col, Row } from 'reactstrap';
+import { /* Badge, */ Col, Row } from 'reactstrap';
 import React, { PropsWithChildren, useEffect, useState } from 'react';
 
 import { ISkill } from './ISkill';
@@ -100,31 +100,31 @@ function createCalculatedSkillItems(items: ISkill.Item[], isVerticalScreen: bool
   );
 }
 
-function createBadge(level?: ISkill.Item['level']) {
-  if (!level) {
-    return '';
-  }
+// function createBadge(level?: ISkill.Item['level']) {
+//   if (!level) {
+//     return '';
+//   }
 
-  const color = (() => {
-    switch (level) {
-      case 3: {
-        return 'primary';
-      }
-      case 2: {
-        return 'secondary';
-      }
-      case 1:
-      default: {
-        return 'light';
-      }
-    }
-  })();
+//   const color = (() => {
+//     switch (level) {
+//       case 3: {
+//         return 'primary';
+//       }
+//       case 2: {
+//         return 'secondary';
+//       }
+//       case 1:
+//       default: {
+//         return 'light';
+//       }
+//     }
+//   })();
 
-  return (
-    <span>
-      <Badge pill color={color}>
-        {level}
-      </Badge>{' '}
-    </span>
-  );
-}
+//   return (
+//     <span>
+//       <Badge pill color={color}>
+//         {level}
+//       </Badge>{' '}
+//     </span>
+//   );
+// }
