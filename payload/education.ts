@@ -11,7 +11,7 @@ const education: IEducation.Payload = {
       endedAt: '2026-12',
     },
     {
-      title: '고려대학교 지능정보 SW 아카데미 7기',
+      title: '고려대학교 지능정보 SW아카데미 7기',
       subTitle: '',
       startedAt: '2025-08',
       endedAt: '2025-12',

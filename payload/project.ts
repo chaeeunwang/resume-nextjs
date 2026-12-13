@@ -59,7 +59,7 @@ const project: IProject.Payload = {
       title: 'Quote Distortion Detection · 뉴스 인용 왜곡 탐지',
       startedAt: '2025-08',
       endedAt: '2025-12',
-      where: '고려대학교 지능정보 SW 아카데미 7기 · 3인 팀',
+      where: '고려대학교 지능정보 SW아카데미 7기 · 3인 팀',
       descriptions: [
         {
           weight: 'SEMI_BOLD',
@@ -76,7 +76,7 @@ const project: IProject.Payload = {
         },
         {
           content:
-            '팀 성과 · 검증 데이터 929건에서 Macro F1 0.8667 기록, 아이디어·구현 대회 장려상 2회',
+            '팀 성과 · 검증 데이터 929건에서 Macro F1 0.8667 기록, 아이디어 경진대회와 프로젝트 경진대회에서 각각 장려상 수상',
         },
         {
           content: 'GitHub · 데이터 구성과 모델 평가',
