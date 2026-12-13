@@ -5,6 +5,12 @@ const education: IEducation.Payload = {
 
   list: [
     {
+      title: 'SK AX SKALA AI·백엔드 과정 수료',
+      subTitle: '최종 팀 프로젝트 A.Map · AI Agent 탐색 및 비교 화면 개발',
+      startedAt: '2026-07',
+      endedAt: '2026-12',
+    },
+    {
       title: '고려대학교 지능정보 SW 아카데미 7기',
       subTitle: '',
       startedAt: '2025-08',

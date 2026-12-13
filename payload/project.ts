@@ -4,48 +4,58 @@ const project: IProject.Payload = {
   disable: false,
   list: [
     {
-      title: 'Quote Distortion Detection: BERT 기반 인용 왜곡 탐지 시스템',
-      startedAt: '2025-08',
-      endedAt: '2025-12',
-      where: '고려대학교 지능정보SW아카데미 7기',
+      title: 'A.Map · AI Agent 탐색과 비교',
+      startedAt: '2026-11',
+      endedAt: '2026-12',
+      where: 'SK AX SKALA 최종 팀 프로젝트 · 프론트엔드',
       descriptions: [
         {
           content:
-            '뉴스 기사 직접인용문과 실제 발언 간 의미 왜곡을 탐지하는 AI 기반 Chrome Extension 서비스 기획 및 개발 주도',
+            '채팅 검색 결과를 조건·기능·Agent 세 열로 연결해 기능별 후보를 비교하는 지도 구현',
+        },
+        { content: '조직·부서·플랫폼 다중 선택과 개별 해제를 지원하는 대시보드 필터 개발' },
+        {
+          content:
+            'CSV 다건 등록 시 저장 전 행별 검토 화면 개선, 모바일 탐색과 하단 버튼 배치 조정',
+        },
+      ],
+      skillKeywords: ['React', 'TypeScript'],
+    },
+    {
+      title: '판교캠 오늘의 메뉴 · macOS 위젯',
+      startedAt: '2026-10',
+      endedAt: '2026-10',
+      where: '개인 프로젝트',
+      descriptions: [
+        { content: '공개 식단 API를 연동해 위젯에서 날짜별 중식과 석식을 바로 확인하도록 구현' },
+        { content: '네트워크 오류 시 마지막으로 받은 메뉴를 유지하고 1분 뒤 재요청하도록 설계' },
+      ],
+      skillKeywords: ['Swift', 'WidgetKit'],
+    },
+    {
+      title: 'Quote Distortion Detection · 뉴스 인용 왜곡 탐지',
+      startedAt: '2025-08',
+      endedAt: '2025-12',
+      where: '고려대학교 지능정보 SW 아카데미 7기 · 3인 팀',
+      descriptions: [
+        {
+          content: '인용문 추출부터 원문 검색, SBERT 문장 정렬, MPNet 왜곡 분류까지 처리 흐름 설계',
         },
         {
           content:
-            'NLP 파이프라인(인용문 추출–원문 탐색–문장 정렬–왜곡 판단)과 모델 학습을 포함한 End-to-End 시스템 설계 및 구현',
-          descriptions: [
-            {
-              content:
-                '정규식 인용문 추출, ko -> en 번역, Google Search 기반 원문 수집, SBERT 유사도 기반 문장 정렬 파이프라인 구축',
-            },
-            {
-              content:
-                '데이터셋 구축 및 GPT 기반 데이터 증강 후 모델 테스트를 거쳐 선정된 MPNet 기반 분류 모델 파인튜닝으로 F1-score 0.86 달성',
-            },
-          ],
+            '기사의 인용문과 원 발언을 한 화면에서 비교하는 React 기반 Chrome 확장 프로그램 화면 구현',
         },
-        {
-          content: '성과',
-          descriptions: [
-            {
-              content: '한국경제신문 지능정보 SW 아이디어 경진대회 장려상 수상',
-            },
-            {
-              content: '고려대학교 지능정보 SW 아카데미 구현대회 장려상 수상',
-            },
-          ],
-        },
+        { content: '같은 원문이 학습·검증 양쪽에 섞이는 문제를 찾아 원문 기준으로 분할 방식 수정' },
+        { content: '팀 평가 결과 · 전체 4,646건 중 검증 929건, Macro F1 0.8667' },
+        { content: '팀 수상 · 아이디어와 구현 부문 장려상 2회' },
       ],
-      skillKeywords: ['JavaScript', 'Python', 'ReactJS', 'Git', 'Notion', 'Figma', 'PowerPoint'],
+      skillKeywords: ['React', 'JavaScript', 'Python', 'SBERT', 'MPNet', 'Figma'],
     },
     {
       title: '딥페이크 방지 필터 어플리케이션: DeepShield',
       startedAt: '2024-09',
       endedAt: '2024-12',
-      where: '고려대학교 체인지메이커스 포럼',
+      where: '제2회 고려대 체인지메이커스 포럼',
       descriptions: [
         {
           content:
@@ -65,7 +75,7 @@ const project: IProject.Payload = {
           ],
         },
         {
-          content: '성과: 앱스토어 정식 출시 및 고려대학교 체인지메이커스 포럼 최우수상 수상',
+          content: '성과: 앱스토어 정식 출시 및 제2회 고려대 체인지메이커스 포럼 최우수상 수상',
         },
       ],
       skillKeywords: ['Python', 'Tensorflow'],
